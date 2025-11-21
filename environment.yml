@@ -1,0 +1,39 @@
+name: fastgromacs
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  # Python
+  - python=3.10
+  
+  # Core dependencies
+  - gromacs>=2020
+  - pyyaml>=5.4
+  - numpy>=1.20
+  - scipy>=1.6
+  - matplotlib>=3.3
+  
+  # API Dependencies
+  - fastapi
+  - uvicorn
+  - python-multipart
+  
+  # Development tools
+  - pytest>=6.0
+  - pytest-cov>=2.0
+  - black>=21.0
+  - flake8>=3.9
+  - mypy>=0.900
+  
+  # Jupyter (optional, for analysis)
+  - jupyter
+  - ipython
+  
+  # Additional analysis tools
+  - pandas>=1.2
+  - seaborn>=0.11
+  
+  # Documentation (optional)
+  - sphinx>=4.0
+  - sphinx_rtd_theme

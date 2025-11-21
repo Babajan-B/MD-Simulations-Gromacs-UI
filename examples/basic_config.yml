@@ -1,0 +1,35 @@
+# Basic FastGROMACS Configuration Example
+# Simple protein simulation with default settings
+
+project: BasicProtein
+
+defaults:
+  forcefield: amber99sb-ildn
+  water: tip3p
+  box_type: cubic
+  box_distance: 1.0  # nm
+  temperature: 300   # K
+  pressure: 1.0      # bar
+
+stages:
+  - name: minimize
+    steps: 50000
+    
+  - name: nvt
+    steps: 50000      # 100 ps
+    ensemble: NVT
+    gen_vel: true
+    
+  - name: npt
+    steps: 50000      # 100 ps
+    ensemble: NPT
+    continuation: true
+    
+  - name: production
+    steps: 5000000    # 10 ns
+    ensemble: NPT
+    continuation: true
+
+systems:
+  - id: protein1
+    pdb: protein1.pdb

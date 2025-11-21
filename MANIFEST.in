@@ -1,0 +1,5 @@
+include README.md
+include LICENSE
+include environment.yml
+recursive-include examples *.yml *.py
+recursive-include docs *.md *.rst

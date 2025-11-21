@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Output
+output/
+*.log
+
+# GROMACS files
+*.gro
+*.top
+*.tpr
+*.xtc
+*.trr
+*.edr
+*.cpt
+*.mdp
+*.itp
+*.pdb
+*.ndx
+*.xvg
+mdout.mdp
+\#*\#
+
+# OS
+.DS_Store
+Thumbs.db
